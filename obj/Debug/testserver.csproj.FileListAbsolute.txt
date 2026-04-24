@@ -1,0 +1,7 @@
+C:\Users\bagof\source\repos\testserver\bin\Debug\testserver.exe.config
+C:\Users\bagof\source\repos\testserver\bin\Debug\testserver.exe
+C:\Users\bagof\source\repos\testserver\bin\Debug\testserver.pdb
+C:\Users\bagof\source\repos\testserver\obj\Debug\testserver.csproj.AssemblyReference.cache
+C:\Users\bagof\source\repos\testserver\obj\Debug\testserver.csproj.CoreCompileInputs.cache
+C:\Users\bagof\source\repos\testserver\obj\Debug\testserver.exe
+C:\Users\bagof\source\repos\testserver\obj\Debug\testserver.pdb
